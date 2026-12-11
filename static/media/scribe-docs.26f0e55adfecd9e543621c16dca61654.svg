@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 360">
+  <defs>
+    <linearGradient id="gScribe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1916"/>
+      <stop offset="100%" stop-color="#8C4227"/>
+    </linearGradient>
+  </defs>
+  <rect width="590" height="360" rx="18" fill="url(#gScribe)"/>
+  <g opacity="0.14">
+    <circle cx="510" cy="60" r="120" fill="#ffffff"/>
+    <circle cx="70" cy="310" r="95" fill="#ffffff"/>
+  </g>
+  <g transform="translate(60,52)" fill="none" stroke="#FADCD0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="96" height="122" rx="12"/>
+    <line x1="20" y1="30" x2="76" y2="30"/>
+    <line x1="20" y1="54" x2="76" y2="54"/>
+    <line x1="20" y1="78" x2="54" y2="78"/>
+    <path d="M68 106 L108 66 L120 78 L80 118 L64 122 Z" stroke="#F49D78"/>
+  </g>
+  <text x="60" y="230" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Scribe Docs Editor</text>
+  <text x="60" y="262" font-family="Arial, sans-serif" font-size="16" fill="#FADCD0">Collaborative Rich-Text Studio · Live on Netlify</text>
+</svg>

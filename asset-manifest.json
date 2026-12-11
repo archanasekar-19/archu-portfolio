@@ -1,21 +1,32 @@
 {
   "files": {
-    "main.css": "/archu-portfolio/static/css/main.c0c7f358.css",
-    "main.js": "/archu-portfolio/static/js/main.310fc044.js",
+    "main.css": "/archu-portfolio/static/css/main.fe8e2bf9.css",
+    "main.js": "/archu-portfolio/static/js/main.4ca5b308.js",
     "static/media/doodledart-gif.gif": "/archu-portfolio/static/media/doodledart-gif.487ac39d8c72b4f935f3.gif",
     "static/media/nsk-gif.gif": "/archu-portfolio/static/media/nsk-gif.be6ea32eb6f256d65413.gif",
-    "static/media/HeroImage.jpg": "/archu-portfolio/static/media/HeroImage.b57022e16f96bb702cdc.jpg",
     "static/media/intern-letter.jpg": "/archu-portfolio/static/media/intern-letter.a90b6febcc923e79780a.jpg",
     "static/media/tuberculosis.png": "/archu-portfolio/static/media/tuberculosis.3738add3ea99a06d27af.png",
     "static/media/Screenshot (36).png": "/archu-portfolio/static/media/Screenshot (36).1f3f121b0aba9bc882bb.png",
     "static/media/Screenshot (40).png": "/archu-portfolio/static/media/Screenshot (40).6b2f05fcafe6d09cc4ef.png",
+    "static/media/achu.jpg": "/archu-portfolio/static/media/achu.6ad39196bac51873eb17.jpg",
     "static/media/kmhsslogo.png": "/archu-portfolio/static/media/kmhsslogo.b86da03b43980c5c022c.png",
     "index.html": "/archu-portfolio/index.html",
-    "main.c0c7f358.css.map": "/archu-portfolio/static/css/main.c0c7f358.css.map",
-    "main.310fc044.js.map": "/archu-portfolio/static/js/main.310fc044.js.map"
+    "static/media/bluebricks-wp.svg": "/archu-portfolio/static/media/bluebricks-wp.e14fb36dae2fe25eebec811fdcb48cb1.svg",
+    "static/media/scribe-docs.svg": "/archu-portfolio/static/media/scribe-docs.26f0e55adfecd9e543621c16dca61654.svg",
+    "static/media/paypulse.svg": "/archu-portfolio/static/media/paypulse.e6f474d7756be8554de5abd2acd959e5.svg",
+    "static/media/mobile-security.svg": "/archu-portfolio/static/media/mobile-security.1a994ee00af33dda306f4ed405f6fd37.svg",
+    "static/media/veri5now.svg": "/archu-portfolio/static/media/veri5now.ec7e533f3d7a08e1c62a099cf7449333.svg",
+    "static/media/ai-workflow.svg": "/archu-portfolio/static/media/ai-workflow.61575bd0469e8d78d948ebab32ea8d21.svg",
+    "static/media/engagebot.svg": "/archu-portfolio/static/media/engagebot.bd421fa9cb61cad0cdaf58595c3148e4.svg",
+    "static/media/sonic-ekyc.svg": "/archu-portfolio/static/media/sonic-ekyc.73d1318928db6b20d101af41bf6399e1.svg",
+    "static/media/license-bb.svg": "/archu-portfolio/static/media/license-bb.33905f136ed35c1fb1d2f60b447f0c59.svg",
+    "static/media/axiom.svg": "/archu-portfolio/static/media/axiom.29f5f6ed117261212244d2aa56f8af24.svg",
+    "static/media/collabrix.svg": "/archu-portfolio/static/media/collabrix.462d04ac88876b322ec129fe697246ad.svg",
+    "main.fe8e2bf9.css.map": "/archu-portfolio/static/css/main.fe8e2bf9.css.map",
+    "main.4ca5b308.js.map": "/archu-portfolio/static/js/main.4ca5b308.js.map"
   },
   "entrypoints": [
-    "static/css/main.c0c7f358.css",
-    "static/js/main.310fc044.js"
+    "static/css/main.fe8e2bf9.css",
+    "static/js/main.4ca5b308.js"
   ]
 }

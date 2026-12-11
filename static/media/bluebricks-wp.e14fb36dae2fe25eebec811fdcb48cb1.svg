@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 360">
+  <defs>
+    <linearGradient id="gBBWP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C1613"/>
+      <stop offset="100%" stop-color="#C24922"/>
+    </linearGradient>
+  </defs>
+  <rect width="590" height="360" rx="18" fill="url(#gBBWP)"/>
+  <g opacity="0.14">
+    <circle cx="510" cy="60" r="120" fill="#ffffff"/>
+    <circle cx="70" cy="310" r="95" fill="#ffffff"/>
+  </g>
+  <g transform="translate(60,55)" fill="none" stroke="#FADCD0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="124" height="92" rx="10"/>
+    <line x1="0" y1="24" x2="124" y2="24"/>
+    <circle cx="18" cy="12" r="2.5" fill="#FADCD0"/>
+    <circle cx="30" cy="12" r="2.5" fill="#FADCD0"/>
+    <rect x="16" y="40" width="44" height="36" rx="5" stroke="#F49D78"/>
+    <line x1="72" y1="44" x2="108" y2="44"/>
+    <line x1="72" y1="62" x2="98" y2="62"/>
+  </g>
+  <text x="60" y="230" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff">BlueBricks Platform</text>
+  <text x="60" y="262" font-family="Arial, sans-serif" font-size="16" fill="#FADCD0">Custom WordPress, ROI Calculator &amp; Brevo CRM</text>
+</svg>

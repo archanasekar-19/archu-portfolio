@@ -126,10 +126,10 @@ const Projects = ({ setOpenModal }) => {
       <Wrapper>
         <HeaderContainer>
           <SectionHeader>
-            <Eyebrow>01 / Enterprise Systems &amp; SDKs</Eyebrow>
-            <Title>Production Platforms &amp; Architecture</Title>
+            <Eyebrow>01 / Enterprise Products &amp; SDKs</Eyebrow>
+            <Title>Enterprise Products &amp; Architecture</Title>
             <Subtitle>
-              Full-stack enterprise platforms built across Next.js, NestJS microservices, AI workflows, cloud CI/CD, and public npm SDKs.
+              Full-stack enterprise products built across Next.js, NestJS microservices, AI workflows, cloud CI/CD, and public npm SDKs.
             </Subtitle>
           </SectionHeader>
         </HeaderContainer>
@@ -180,7 +180,7 @@ const Projects = ({ setOpenModal }) => {
             <SpotlightCard>
               <SpotlightTop>
                 <BadgeRow>
-                  <CategoryPill>Enterprise Production</CategoryPill>
+                  <CategoryPill>Enterprise Product</CategoryPill>
                   <MiniTag>{activeProject.date}</MiniTag>
                   {activeProject.confidential && (
                     <MiniTag>

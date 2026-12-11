@@ -152,7 +152,7 @@ const HeroSection = () => {
               <MetricValue>
                 9<span>+</span>
               </MetricValue>
-              <MetricLabel>Enterprise Systems &amp; Offline SDKs</MetricLabel>
+              <MetricLabel>Enterprise SaaS Products &amp; SDKs</MetricLabel>
             </MetricCard>
             <MetricCard>
               <MetricValue>

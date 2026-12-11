@@ -292,7 +292,7 @@ const ProjectDetails = ({ openModal, setOpenModal }) => {
           <TopBar>
             <BadgeRow>
               <CategoryPill>
-                {project.category === 'professional' ? 'Enterprise Production' : 'Research & Build'}
+                {project.category === 'professional' ? 'Enterprise Product' : 'Research & Build'}
               </CategoryPill>
               <DatePill>
                 <FiCalendar size={12} /> {project.date}

@@ -433,7 +433,7 @@ export const Bio = {
       company: "BlueBricks Technologies Pvt. Ltd.",
       location: "Pune (Remote)",
       date: "Apr 2024 - Present",
-      desc: "Engineering production fintech & AI SaaS platforms equally across Frontend (React.js, Next.js, TypeScript), Backend (Node.js, NestJS, ASP.NET Core, Microservices, Kafka/RabbitMQ/BullMQ), AI Workflows (OTAA BPMN, LangGraph, MCP, Sonic eKYC), BlueBricks License offline/cloud licensing & public npm SDKs (sonic-widget, license-bb), corporate WordPress/Brevo automation, banking authenticator apps, and Dockerized multi-service GitHub Actions CI/CD pipelines.",
+      desc: "Engineering production fintech & AI SaaS products equally across Frontend (React.js, Next.js, TypeScript), Backend (Node.js, NestJS, ASP.NET Core, Microservices, Kafka/RabbitMQ/BullMQ), AI Workflows (OTAA BPMN, LangGraph, MCP, Sonic eKYC), BlueBricks License offline/cloud licensing & public npm SDKs (sonic-widget, license-bb), corporate WordPress/Brevo automation, banking authenticator apps, and Dockerized multi-service GitHub Actions CI/CD pipelines.",
       skills: [
         "React.js",
         "Next.js",
@@ -528,7 +528,7 @@ export const Bio = {
       title: "OTAA — Agentic AI Workflow Orchestration",
       date: "2024 - Present",
       description:
-        "Full-stack no-code/low-code BPMN orchestration platform powering autonomous AI agents, dynamic survey forms, and multi-provider LLM pipelines.",
+        "Full-stack no-code/low-code BPMN orchestration product powering autonomous AI agents, dynamic survey forms, and multi-provider LLM pipelines.",
       frontendFeatures: [
         "Built the visual BPMN process studio in Next.js using bpmn-js, @bpmn-io/properties-panel, and diagram-js-minimap.",
         "Embedded @monaco-editor/react for live script authoring, human-in-the-loop approvals, and SurveyJS trigger-based form builders.",
@@ -555,7 +555,7 @@ export const Bio = {
       title: "Veri5Now — eSign, Aadhaar & Fillable PDFs",
       date: "2024 - Present",
       description:
-        "Full-stack enterprise eSign, Aadhaar digital signature, eAgreement/fillable PDF, and video KYC platform powered by NestJS microservices.",
+        "Full-stack enterprise eSign, Aadhaar digital signature, eAgreement/fillable PDF, and video KYC product powered by NestJS microservices.",
       frontendFeatures: [
         "Built eSign & embedded iframe signing flows, drag-and-drop PDF signature/annotation placement, and eAgreement fillable PDF creators (pdf-lib, html2pdf.js).",
         "Developed a collaborative Tiptap Rich Text & Template Editor alongside Document Tamper Detection and real-time Video Sign (@jitsi/react-sdk).",
@@ -720,7 +720,7 @@ export const Bio = {
     },
     {
       id: 9,
-      title: "BlueBricks Corporate Platform & ROI Engine",
+      title: "BlueBricks Corporate Website & ROI Engine",
       date: "2024 - Present",
       description:
         "Custom full-stack WordPress enterprise website, dynamic multi-currency ROI Calculator, resource gating, and automated Brevo CRM workflows.",

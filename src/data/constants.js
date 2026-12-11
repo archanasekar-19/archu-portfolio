@@ -6,72 +6,174 @@ import kec from '../images/keclogo.png';
 import kmhsslogo from '../images/kmhsslogo.png';
 import doodledart from '../images/doodledart-gif.gif';
 import nskgif from '../images/nsk-gif.gif';
+import veri5now from '../images/professional/veri5now.svg';
+import collabrix from '../images/professional/collabrix.svg';
+import engagebot from '../images/professional/engagebot.svg';
+import axiom from '../images/professional/axiom.svg';
+import aiWorkflow from '../images/professional/ai-workflow.svg';
+import mobileSecurity from '../images/professional/mobile-security.svg';
+import sonicImg from '../images/professional/sonic-ekyc.svg';
+import licenseImg from '../images/professional/license-bb.svg';
+import scribeImg from '../images/professional/scribe-docs.svg';
+import paypulseImg from '../images/professional/paypulse.svg';
+import bbWpImg from '../images/professional/bluebricks-wp.svg';
+
+const bluebricksLogo = `${process.env.PUBLIC_URL}/companies/bluebricks-logo.png`;
+const vuramLogoDark = `${process.env.PUBLIC_URL}/companies/vuram-logo-dark.svg`;
+const vuramLogoWhite = `${process.env.PUBLIC_URL}/companies/vuram-logo-white.svg`;
+
 export const Bio = {
     name: "Archana Sekar",
     roles: [
       "Full Stack Developer",
-      "Android Developer",
-      "Software Developer",
+      "Frontend & Backend Engineer",
+      "AI Workflow Engineer",
+      "Mobile App Developer",
     ],
     description:
-      "Conscientious, Tactful and Results-Driven Graduate in Computer Science and Engineering seeking for a position where I can flaunt my technical prowess. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
+      "Enterprise-focused Full Stack Software Engineer (3+ years experience) building fintech SaaS applications equally across Frontend (React, Next.js, TypeScript), Backend (Node.js, NestJS, ASP.NET Core, Microservices, Kafka/RabbitMQ), AI Workflows (LangChain, RAG, MCP), and Mobile (React Native, Swift, Kotlin).",
     github: "https://github.com/archanasekar-19",
     resume:
-      "https://drive.google.com/file/d/1waocY_BKrzufGZTyFWMhBAdRtWT3mTbr/view?usp=sharing",
+      "https://drive.google.com/file/d/1nDmY0nf9tx1XUWxOYDpy1ajKxHfSMlWr/view?usp=sharing",
     linkedin: "https://www.linkedin.com/in/archana-sekar-54893b280/",
+    email: "archanakmhss@gmail.com",
+    phone: "+91 9384257033",
+    location: "Tiruppur, Tamil Nadu, India",
   };
+
+  export const publishedApps = [
+    {
+      name: "Canadia Bank Authenticator",
+      subtitle: "Enterprise Banking 2FA & Push MFA",
+      platform: "Google Play & iOS App Store",
+      playStore: "https://play.google.com/store/apps/details?id=com.canadiabank.auth.android&hl=en_IN",
+    },
+    {
+      name: "ACLEDA Bank Push",
+      subtitle: "Transaction Signing & Push Auth",
+      platform: "Google Play & iOS App Store",
+      playStore: "https://play.google.com/store/apps/details?id=com.bluebricks.acledapush&hl=en_IN",
+    },
+    {
+      name: "Absolute Token",
+      subtitle: "Passwordless FIDO2 & Soft Token",
+      platform: "Google Play & iOS App Store",
+      playStore: "https://play.google.com/store/apps/details?id=com.bluebricks.absolutetoken&hl=en_IN",
+    },
+  ];
+
+  export const npmPackages = [
+    {
+      name: "sonic-widget",
+      install: "npm i sonic-widget",
+      tagline: "Embeddable AI-powered eKYC & MediaPipe/TensorFlow liveness onboarding widget",
+      url: "https://www.npmjs.com/package/sonic-widget",
+    },
+    {
+      name: "license-bb",
+      install: "npm i license-bb",
+      tagline: "Cryptographic enterprise software licensing & serial-key validation SDK",
+      url: "https://www.npmjs.com/package/license-bb",
+    },
+  ];
   
   export const skills = [
     {
-      title: "Frontend",
+      title: "Frontend & UI Architecture",
       skills: [
         {
-          name: "React Js",
+          name: "React.js",
           image:
             "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0xMS41IC0xMC4yMzE3NCAyMyAyMC40NjM0OCI+CiAgPHRpdGxlPlJlYWN0IExvZ288L3RpdGxlPgogIDxjaXJjbGUgY3g9IjAiIGN5PSIwIiByPSIyLjA1IiBmaWxsPSIjNjFkYWZiIi8+CiAgPGcgc3Ryb2tlPSIjNjFkYWZiIiBzdHJva2Utd2lkdGg9IjEiIGZpbGw9Im5vbmUiPgogICAgPGVsbGlwc2Ugcng9IjExIiByeT0iNC4yIi8+CiAgICA8ZWxsaXBzZSByeD0iMTEiIHJ5PSI0LjIiIHRyYW5zZm9ybT0icm90YXRlKDYwKSIvPgogICAgPGVsbGlwc2Ugcng9IjExIiByeT0iNC4yIiB0cmFuc2Zvcm09InJvdGF0ZSgxMjApIi8+CiAgPC9nPgo8L3N2Zz4K",
         },
         {
+          name: "Next.js",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+        },
+        {
+          name: "TypeScript",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+        },
+        {
+          name: "JavaScript",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+        },
+        {
+          name: "Vite",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg",
+        },
+        {
+          name: "Angular",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg",
+        },
+        {
+          name: "Vue.js",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg",
+        },
+        {
           name: "Redux",
           image:
-            "https://d33wubrfki0l68.cloudfront.net/0834d0215db51e91525a25acf97433051f280f2f/c30f5/img/redux.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg",
         },
+        { name: "Zustand", image: "" },
+        { name: "TanStack Query", image: "" },
         {
-          name: "HTML",
-          image: "https://www.w3.org/html/logo/badge/html5-badge-h-solo.png",
-        },
-        {
-          name: "CSS",
+          name: "Material UI",
           image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1452px-CSS3_logo_and_wordmark.svg.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg",
         },
         {
-          name: "JSX",
+          name: "Tailwind CSS",
           image:
-            "https://raw.githubusercontent.com/jsx-ir/logo/master/jsx.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg",
+        },
+        {
+          name: "HTML5 / CSS3 / SCSS",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
         },
         {
           name: "Bootstrap",
           image:
-            "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg",
         },
-        {
-          name: "Material UI",
-          image:
-            "data:image/png;base64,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",
-        },
+        { name: "React Flow", image: "" },
+        { name: "Tiptap / Monaco", image: "" },
       ],
     },
     {
-      title: "Backend",
+      title: "Backend, APIs & Messaging",
       skills: [
         {
-          name: "Node Js",
-          image: "https://nodejs.org/static/images/logo.svg",
+          name: "Node.js",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
         },
         {
-          name: "Express Js",
+          name: "NestJS",
           image:
-            "data:image/png;base64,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",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg",
+        },
+        {
+          name: "Express.js",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg",
+        },
+        {
+          name: "ASP.NET Core (.NET 6+)",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg",
+        },
+        {
+          name: "FastAPI",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg",
         },
         {
           name: "Python",
@@ -79,189 +181,244 @@ export const Bio = {
             "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
         },
         {
-          name: "MySQL",
-          image:
-            "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg",
-        },
-        {
-          name: "MongoDB",
-          image:
-            "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg",
-        },
-        {
-          name: "Firebase",
-          image: "https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg",
-        },
-      ],
-    },
-    {
-      title: "Android",
-      skills: [
-        {
           name: "Java",
           image:
             "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
         },
         {
-          name: "Kotlin",
+          name: "PHP",
           image:
-            "https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg",
+        },
+        { name: "RESTful & Webhook APIs", image: "" },
+        { name: "JWT / OAuth / SAML", image: "" },
+        { name: "WebSocket / WebRTC", image: "" },
+        { name: "Microservices", image: "" },
+        { name: "3rd-Party Integrations", image: "" },
+        {
+          name: "Redis",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg",
         },
         {
-          name: "XML",
+          name: "Apache Kafka",
           image:
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBMw6_RdwKQ9bDFfnKDX1iwMl4bVJEvd9PP53XuIw&s",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg",
         },
         {
-          name: "Android Studio",
+          name: "RabbitMQ",
           image:
-            "https://developer.android.com/static/studio/images/new-studio-logo-1_1920.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg",
         },
+        { name: "BullMQ", image: "" },
       ],
     },
     {
-      title: "Machine Learning",
+      title: "Databases, Cloud & DevOps",
       skills: [
         {
-          name: "Python",
+          name: "MongoDB",
           image:
-          "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg",
         },
         {
-          name: "Tensorflow",
-          image: "https://w7.pngwing.com/pngs/56/909/png-transparent-tensorflow-deep-learning-keras-machine-learning-caffe-thumbtack-miscellaneous-angle-rectangle-thumbnail.png",
+          name: "PostgreSQL",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+        },
+        {
+          name: "MySQL",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg",
+        },
+        {
+          name: "MS-SQL",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg",
+        },
+        {
+          name: "Firebase",
+          image: "https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg",
+        },
+        {
+          name: "AWS (S3, EC2, IAM, VPC, ELB)",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+        },
+        {
+          name: "Google Cloud (GCP)",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg",
+        },
+        {
+          name: "Azure",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg",
+        },
+        {
+          name: "Docker",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+        },
+        {
+          name: "Kubernetes",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg",
+        },
+        {
+          name: "GitHub Actions CI/CD",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg",
+        },
+        {
+          name: "Jenkins",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg",
+        },
+        {
+          name: "Jest",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg",
+        },
+        { name: "Cypress", image: "" },
+        { name: "Unit & Regression Testing", image: "" },
+      ],
+    },
+    {
+      title: "AI, Automation & ML",
+      skills: [
+        { name: "LLMs & Agentic AI", image: "" },
+        { name: "RAG Pipelines", image: "" },
+        { name: "LangChain", image: "" },
+        { name: "LangGraph", image: "" },
+        { name: "MCP (Model Context Protocol)", image: "" },
+        { name: "Camunda / bpmn-js", image: "" },
+        { name: "Tokenization & Embeddings", image: "" },
+        { name: "pgvector", image: "" },
+        {
+          name: "PyTorch",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg",
+        },
+        {
+          name: "TensorFlow",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
         },
         {
           name: "Keras",
           image:
-            "https://w7.pngwing.com/pngs/571/118/png-transparent-keras-logo-thumbnail.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg",
         },
-        // {
-        //   name: "Jupyter Notebook",
-        //   image:
-        //     "https://jupyter.org/assets/homepage/main-logo.svg",
-        // },
-        // {
-        //   name: "Google Colab",
-        //   image:
-        //     "https://w7.pngwing.com/pngs/968/991/png-transparent-google-colab-logo-tech-companies-thumbnail.png",
-        // },
         {
           name: "Scikit-Learn",
           image:
-            "https://raw.githubusercontent.com/scikit-learn/scikit-learn/e5ce4bc0f6eb8fe21cd4e3dcebabefcc5485f907/doc/logos/scikit-learn-logo.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg",
         },
         {
-          name: "Numpy",
+          name: "NumPy & Pandas",
           image:
-            "https://numpy.org/images/logo.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg",
         },
         {
-          name: "Pandas",
+          name: "OpenCV / MediaPipe",
           image:
-            "https://raw.githubusercontent.com/pandas-dev/pandas/761bceb77d44aa63b71dda43ca46e8fd4b9d7422/web/pandas/static/img/pandas.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg",
         },
-        {
-          name: "OpenCV",
-          image:
-            "https://opencv.org/wp-content/uploads/2022/05/logo.png",
-        },
-        {
-          name: "Matplotlib",
-          image:
-            "https://matplotlib.org/_static/logo2.svg",
-        },
+        { name: "NLP & CNN Architectures", image: "" },
       ],
     },
     {
-      title: "Devops",
-      skills: [
-        {
-          name: "AWS S3",
-          image:
-            "https://cdn.worldvectorlogo.com/logos/amazon-s3-simple-storage-service.svg",
-        },
-        {
-          name: "AWS EC2",
-          image:
-            "https://www.logicata.com/wp-content/uploads/2020/08/Amazon-EC2@4x-e1593195270371.png",
-        },
-        {
-          name: "AWS Elastic Load Balancing",
-          image:
-            "https://cdn.worldvectorlogo.com/logos/aws-elastic-beanstalk-1.svg",
-        },
-        {
-          name: "AWS VPC",
-          image:
-            "https://miro.medium.com/v2/resize:fit:512/0*81xCYukT_2jKzxgJ.png",
-        },
-        {
-          name: "AWS IAM",
-          image:
-            "https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/aws-cloud-security/control-access-with-aws-identity-and-access-management/images/3d5ecfeab35e8dfc1eb781f7880fafc9_99-c-15-ccc-fe-5-e-4-d-8-f-bcfc-193197-b-9-dc-7-b.png",
-        },
-      ],
-    },
-    {
-      title: "Others",
+      title: "Languages & Mobile",
       skills: [
         {
           name: "C",
           image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/695px-C_Programming_Language.svg.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg",
         },
         {
-          name: "Java",
+          name: "R",
           image:
-            "https://raw.githubusercontent.com/jmnote/z-icons/master/svg/java.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg",
+        },
+        { name: "SQL / NoSQL", image: "" },
+        {
+          name: "React Native",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
         },
         {
-          name: "Javascript",
+          name: "Swift",
           image:
-            "https://raw.githubusercontent.com/jmnote/z-icons/master/svg/javascript.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg",
         },
         {
-          name: "Java Swing",
+          name: "Kotlin",
           image:
-            "https://raw.githubusercontent.com/jmnote/z-icons/master/svg/java.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg",
         },
         {
-          name: "PHP",
+          name: "Android Studio",
           image:
-            "https://raw.githubusercontent.com/jmnote/z-icons/master/svg/php.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg",
         },
+        { name: "XML", image: "" },
+        { name: "CocoaPods", image: "" },
+        { name: "Passwordless FIDO2", image: "" },
+        { name: "SwiftyRSA / Biometrics", image: "" },
+        { name: "Play & App Store Releases", image: "" },
+        { name: "Java Swing", image: "" },
+        { name: "Appian Low Code", image: "" },
+      ],
+    },
+    {
+      title: "Tools, CMS & Core CS",
+      skills: [
         {
-          name: "Git",
+          name: "Git & GitHub",
           image:
-            "https://raw.githubusercontent.com/jmnote/z-icons/master/svg/git.svg",
-        },
-        {
-          name: "GitHub",
-          image:
-            "https://raw.githubusercontent.com/jmnote/z-icons/master/svg/github.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
         },
         {
           name: "VS Code",
           image:
-            "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/visual-studio-code-icon.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg",
+        },
+        {
+          name: "Eclipse IDE",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/eclipse/eclipse-original.svg",
+        },
+        {
+          name: "Jupyter Notebook",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg",
         },
         {
           name: "Postman",
           image:
-            "https://cdn.worldvectorlogo.com/logos/postman.svg",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg",
         },
         {
           name: "Figma",
           image:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Figma-logo.svg/1667px-Figma-logo.svg.png",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg",
         },
         {
-          name: "Appian Low Code",
+          name: "WordPress / Brevo",
           image:
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdMZK1RAJmML1p635QzHD0-s15F_gH0T64XTodlj4EsAkBsCYeFp_JFu9WWZpvpxybdEk&usqp=CAU",
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-plain.svg",
         },
-        
+        {
+          name: "Jira & Kanban",
+          image:
+            "https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg",
+        },
+        { name: "OOPS & DSA", image: "" },
+        { name: "CASL RBAC & SSO", image: "" },
+        { name: "Agile Methodology", image: "" },
+        { name: "Debugging & Support", image: "" },
+        { name: "MS Excel & PowerPoint", image: "" },
       ],
     },
   ];
@@ -269,16 +426,44 @@ export const Bio = {
   export const experiences = [
     {
       id: 0,
-      img: "https://media.licdn.com/dms/image/C560BAQG6BDllGf9Byg/company-logo_200_200/0/1675947808788/wnsvuram_logo?e=1718841600&v=beta&t=VgB5cP4luU8ynOrYEdtfTANkXzEqqGJZmGfcIov4Y0s",
-      role: "Associate Technical Consultant Intern",
-      company: "WNS Vuram",
-      date: "Jan 2023 - Apr 2023",
-      desc: "Gained Hands-On Experience in Appian Web Development integrated with MySQL to facilitate data storage. Experienced in crafting visually appealing and user-friendly interfaces, Specialized in UI/UX design. Developed Ad Sales Activation Application using Appian Low Code Platform as a work of POC.",
+      img: bluebricksLogo,
+      imgDark: bluebricksLogo,
+      companyUrl: "https://www.bluebricks.solutions/",
+      role: "Full Stack & Mobile Developer",
+      company: "BlueBricks Technologies Pvt. Ltd.",
+      location: "Pune (Remote)",
+      date: "Apr 2024 - Present",
+      desc: "Engineering production fintech & AI SaaS platforms equally across Frontend (React.js, Next.js, TypeScript), Backend (Node.js, NestJS, ASP.NET Core, Microservices, Kafka/RabbitMQ/BullMQ), AI Workflows (OTAA BPMN, LangGraph, MCP, Sonic eKYC), BlueBricks License offline/cloud licensing & public npm SDKs (sonic-widget, license-bb), corporate WordPress/Brevo automation, banking authenticator apps, and Dockerized multi-service GitHub Actions CI/CD pipelines.",
       skills: [
-        "Appian",
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "NestJS",
+        "ASP.NET Core",
+        "JWT / OAuth",
+        "MongoDB / PostgreSQL / MySQL / MS-SQL",
+        "Kafka / RabbitMQ",
+        "Docker & GitHub Actions CI/CD",
+        "AWS / GCP / Azure / Firebase",
+        "Third-Party APIs",
+        "Jest / Cypress",
+      ],
+    },
+    {
+      id: 1,
+      img: vuramLogoDark,
+      imgDark: vuramLogoWhite,
+      companyUrl: "https://www.vuram.com/",
+      role: "Associate Technical Consultant (Intern)",
+      company: "WNS Vuram",
+      location: "Chennai",
+      date: "Jan 2023 - Apr 2023",
+      desc: "Developed enterprise applications on the Appian Low Code Platform with MySQL, delivering solutions including a Cab Request Management System and an Advertisement Sales Activation (POC). Optimized database queries and crafted clean UI/UX in Agile teams.",
+      skills: [
+        "Appian Low Code",
         "MySQL",
-        "Business Process Managament",
-        "UI & UX",
+        "Business Process Management",
+        "UI/UX Design",
         "Unit Testing",
         "Agile",
       ],
@@ -286,6 +471,25 @@ export const Bio = {
       docImage:intern
     },
     ];
+
+  export const certifications = [
+    {
+      title: "Fake News Detection using Machine Learning",
+      issuer: "IEEE ICCCI, Coimbatore (Published Research Paper)",
+      date: "Jan 2023",
+      url: "https://ieeexplore.ieee.org/document/10128339",
+    },
+    {
+      title: "Team2Solve & Code2Build",
+      issuer: "NASSCOM Experiential Certification",
+      date: "Apr 2023",
+    },
+    {
+      title: "Social Networks",
+      issuer: "NPTEL / SWAYAM Certification",
+      date: "Apr 2022",
+    },
+  ];
   
   export const education = [
     {
@@ -318,66 +522,349 @@ export const Bio = {
   ];
   
   export const projects = [
+    // ---------- PROFESSIONAL PROJECTS (BlueBricks Technologies, Apr 2024 - Present) ----------
     {
       id: 1,
-      title: "NSK Meditech",
-      date: "Jun 2023 - Jul 2023",
+      title: "OTAA — Agentic AI Workflow Orchestration",
+      date: "2024 - Present",
       description:
-        "NSK Meditech E-Commerce Site is a user-friendly interface provisioned with viewing products, reviewing products, placing orders, tracking orders as a User and performing CRUD operations to the users and products as an Admin",
-      image:nskgif,
-      tags: [
-        "React Js",
-        "Redux",
-        "MongoDB Atlas Cloud",
-        "Node Js",
-        "Express Js",
-        "Stripe Js",
-        "Postman"
+        "Full-stack no-code/low-code BPMN orchestration platform powering autonomous AI agents, dynamic survey forms, and multi-provider LLM pipelines.",
+      frontendFeatures: [
+        "Built the visual BPMN process studio in Next.js using bpmn-js, @bpmn-io/properties-panel, and diagram-js-minimap.",
+        "Embedded @monaco-editor/react for live script authoring, human-in-the-loop approvals, and SurveyJS trigger-based form builders.",
+        "Implemented CASL RBAC permissions, TanStack Query, Redux Toolkit, and MUI X Data Grid Premium analytics."
       ],
-      category: "webapp",
-      github: "https://github.com/archanasekar-19",
+      backendFeatures: [
+        "Engineered NestJS + TypeScript microservices with JWT & API-key authentication, Redis, and BullMQ distributed job queues.",
+        "Built enterprise 3rd-party integration handlers for Twilio, Salesforce, HubSpot, Stripe, GitHub, Zoho, Merge.dev, and Firebase.",
+        "Orchestrated LangChain, LangGraph, MCP, PostgreSQL (pgvector) RAG, and multi-LLM nodes (Anthropic, OpenAI, AWS Bedrock, GCP VertexAI) with GitHub Actions Docker CI/CD."
+      ],
+      image: aiWorkflow,
+      tags: ["Next.js", "NestJS", "bpmn-js", "JWT", "LangGraph", "MCP", "BullMQ", "pgvector", "Firebase", "GCP VertexAI", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: true,
+      productUrl: "https://otaa.collabrix.works/",
+      demos: [
+        { label: "Part 1: Studio & Flows", url: "https://www.loom.com/share/2913ae143c2a4536be68f02b7d7ca312", platform: "loom" },
+        { label: "Part 2: AI Agents & MCP", url: "https://www.loom.com/share/ffac374459324eeab4ea7da06ba1423b", platform: "loom" },
+        { label: "Part 3: Integrations & Run", url: "https://www.loom.com/share/115a3f7c8c894618b9d4994753ad3f3e", platform: "loom" },
+      ],
     },
     {
       id: 2,
-      title: "Fake News Detection Using Machine Learning",
-      date: "Dec 2022",
+      title: "Veri5Now — eSign, Aadhaar & Fillable PDFs",
+      date: "2024 - Present",
       description:
-        "Research-Based ML model to detect Real and Fake News Collected Labelled Dataset from Kaggle, Extracted Features that could include text analysis, sentiment analysis, linguistic features. Employed ML Algorithms like Random Forest, Naive Bayes, Support Vector Machines. Trained Model and Specified the performance metrics that include accuracy, precision, recall, and F1score. Also, An ensemble model is created by training three independent machine learning models using different segments of samples and then using a simple majority vote of the three models to determine the final predictions.",
-      image:fake,
-      tags: ["Python", "Kaggle", "Pandas", "Numpy", "Spacy", "Unidecode" , "Scikit-learn"],
-      category: "ml",
-      paper:"https://ieeexplore.ieee.org/document/10128339"
+        "Full-stack enterprise eSign, Aadhaar digital signature, eAgreement/fillable PDF, and video KYC platform powered by NestJS microservices.",
+      frontendFeatures: [
+        "Built eSign & embedded iframe signing flows, drag-and-drop PDF signature/annotation placement, and eAgreement fillable PDF creators (pdf-lib, html2pdf.js).",
+        "Developed a collaborative Tiptap Rich Text & Template Editor alongside Document Tamper Detection and real-time Video Sign (@jitsi/react-sdk).",
+        "Integrated cloud pickers & SSO for Microsoft OneDrive (@azure/msal-react), Google Drive, Dropbox, and SimpleWebAuthn passwordless signing."
+      ],
+      backendFeatures: [
+        "Engineered NestJS microservices (backend, sign-service, mail-service, bulk-generator, webhook) communicating via RabbitMQ and JWT auth strategies.",
+        "Built Aadhaar eSign backend pipelines (aadhaar.service.ts), e-Sign AcroForm PDF stamping (sign-service), and license-gated fillable PDF zip generation (fill.service.ts).",
+        "Integrated Xero, Twilio Video, WhatsApp, AWS S3, Google Generative AI PDF summarization, ClamAV scanning, and GitHub Actions multi-service Docker CI/CD."
+      ],
+      image: veri5now,
+      tags: ["Next.js", "NestJS Microservices", "Aadhaar eSign", "Fillable PDFs", "Tiptap", "JWT", "RabbitMQ", "AWS S3", "Azure MSAL", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: true,
+      productUrl: "https://app.veri5now.com/",
+      demos: [
+        { label: "eSign & Document Demo", url: "https://youtu.be/5PH_0V6aYTs?list=PL0YWyeK4uph1xNPAOBSwH8apAkKX3T3F6", platform: "youtube" },
+      ],
     },
     {
-        id: 3,
-        title: "Tuberculosis Detection Using Machine Learning",
-        date: "Dec 2022",
-        description:
-          "Research Based Deep learning model for the automated detection of tuberculosis from medical imaging data.The Model is used on the Chest X-Ray images dataset acquired from Kaggle. Extracted features include patterns, textures, or other visual cues associated with tuberculosis. Convolutional Neural Network models like DenseNet121 and EfficientNetB6 used on the dataset acquired from Kaggle,  for diagnosis of Tuberculosis categorization",
-        image:tub,
-        tags: ["Python", "Kaggle", "Pandas", "Tensorflow", "Keras", "Matplotlib" , "Seaborn", "Shutil", "CV"],
-        category: "ml",
-      },
-      {
-        id: 4,
-        title: "DoodleDart",
-        date: "Jan 2024",
-        description:
-          "Notes Taking App. It has a login/signup page where users can log in with their Google account. Users can also perform CRUD operations on the Notes. It has a menu provisioning Logout and a Splash Screen",
-        image:doodledart,
-        tags: ["Java", "Kotlin", "Android Studio", "Firebase", "Google Auth"],
-        category: "android",
-      },
-      {
-        id: 5,
-        title: "Society Grievances Dashboard",
-        date: "Sep 2021",
-        description:
-          "A Swing Application using basic components that allowed people of society to post their complaints and the Authorities can also view and perform CRUD operations on the complaint.",
-        image:swing,
-        tags: ["Java", "Java Swing", "MySQL", "Eclipse"],
-        category: "webapp",
-      },
+      id: 3,
+      title: "Collabrix — PRM, Workforce & Biometric ATD",
+      date: "2024 - Present",
+      description:
+        "Full-stack Partner Relationship Management, ticketing, automated quotation engine, and biometric attendance suite with MCP support.",
+      frontendFeatures: [
+        "Architected Next.js portal modules for Zendesk-style ticketing, partner onboarding, shift/leave calendars (@fullcalendar/react), and MUI X Data Grid views.",
+        "Built dynamic quotation & rich-text workflows using React Quill, TanStack Query, Google Maps, and multi-tier CASL RBAC.",
+        "Paired the web portal with the Collabrix-bio-ATD biometric mobile attendance experience."
+      ],
+      backendFeatures: [
+        "Built NestJS APIs with JWT & OAuth guards, automated DOCX/PDF quotation rendering (docxtemplater, Puppeteer), and ClamAV file scanning.",
+        "Integrated Firebase Admin push notifications, Microsoft Graph, Google Auth, AWS S3, Redis caching, and RabbitMQ async workers.",
+        "Added @modelcontextprotocol/sdk (MCP) AI endpoints and automated Docker image builds via GitHub Actions CI/CD."
+      ],
+      image: collabrix,
+      tags: ["Next.js", "NestJS", "JWT / OAuth", "Firebase", "Azure MS Graph", "MCP SDK", "FullCalendar", "RabbitMQ", "AWS S3", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: true,
+      productUrl: "https://app.collabrix.works/",
+      demos: [
+        { label: "PRM & Attendance Demo", url: "https://youtu.be/tnFju5zzXU0?list=PL0YWyeK4uph0EEeFs2KZAC-xtOy-kT1xr", platform: "youtube" },
+      ],
+    },
+    {
+      id: 4,
+      title: "Sonic eKYC & sonic-widget (Public npm)",
+      date: "2024 - Present",
+      description:
+        "Embeddable zero-friction eKYC identity verification widget published on npm & jsDelivr CDN with on-device AI face, liveness & document capture.",
+      frontendFeatures: [
+        "Built and maintain the public sonic-widget npm package & UMD CDN bundle, embeddable via a single <script> tag on any partner site.",
+        "Implemented real-time on-device computer vision for liveness, selfie, head/hand, and document capture using MediaPipe Tasks Vision & TensorFlow.js.",
+        "Engineered live webcam cropping (react-cropper), RecordRTC capture, TTS voice prompts, FingerprintJS telemetry, and reCAPTCHA v3."
+      ],
+      backendFeatures: [
+        "Integrated backend verification APIs for document OCR matching, face verification scores, session tokens (JWT), and audit logging.",
+        "Supported multi-channel widget configuration (web & SonicMobileWidget) with client key validation, webhook callbacks, and Dockerized GitHub Actions CI/CD builds."
+      ],
+      image: sonicImg,
+      tags: ["React", "npm: sonic-widget", "TensorFlow.js", "MediaPipe Vision", "FingerprintJS", "JWT", "RecordRTC", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: false,
+      npmUrl: "https://www.npmjs.com/package/sonic-widget",
+      npmCommand: "npm i sonic-widget",
+      demos: [
+        { label: "Live eKYC Demo", url: "https://youtu.be/Ol1V91bdB_Y?list=PL0YWyeK4uph2iCuqKI6XsvgJze9p8Ve9i", platform: "youtube" },
+      ],
+    },
+    {
+      id: 5,
+      title: "Engage — No-Code Omnichannel Chatbot",
+      date: "2024 - Present",
+      description:
+        "Full-stack visual bot-flow builder and embeddable omnichannel chat widget supporting WhatsApp, Telegram, AI web scraping & live video.",
+      frontendFeatures: [
+        "Engineered the interactive drag-and-drop conversation builder in Next.js using React Flow with real-time Socket.IO flow previews.",
+        "Built a customizable glassmorphism widget skinning engine (chatbot-widget-js), FullCalendar slot booking, Jitsi video handoff, and WordPress plugin."
+      ],
+      backendFeatures: [
+        "Developed NestJS backend services (chatbot-backend-oracle & chatbot-scraper) with JWT auth, Redis Pub/Sub propagation, and webhook dispatchers.",
+        "Integrated 3rd-party APIs: WhatsApp Business API, Telegram (telegraf), Viber, LinkedIn, Facebook, Gmail, Microsoft Azure MSAL/Graph, Google Calendar, and Stripe.",
+        "Built an automated AI web scraper (Puppeteer, tiktoken, OpenAI) and GitHub Actions Docker CI/CD pipelines."
+      ],
+      image: engagebot,
+      tags: ["Next.js", "NestJS", "React Flow", "JWT", "WhatsApp / Telegram", "Azure MSAL", "Stripe / Google Cal", "OpenAI Scraper", "Redis", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: true,
+      productUrl: "https://app.engagebot.works",
+      demos: [
+        { label: "Chatbot Studio Demo", url: "https://youtu.be/C056jwQqd8c?list=PL0YWyeK4uph0dlnwukpNPPehEm6Ht2l5m", platform: "youtube" },
+      ],
+    },
+    {
+      id: 6,
+      title: "BlueBricks License — Offline & Cloud Licensing",
+      date: "2024 - Present",
+      description:
+        "Full-stack enterprise software licensing engine supporting air-gapped offline .pem certificates (AES-256 + RSA), cloud entitlements & multi-language SDKs.",
+      frontendFeatures: [
+        "Built the React licensing console and interactive API Playground (Initialize, InitOffline, GetFeatures, UpdateLicense, AesRsaPage).",
+        "Implemented client/operator portals with Chart.js analytics, Excel report exports, and Stripe checkout workflows."
+      ],
+      backendFeatures: [
+        "Engineered the Offline Licensing Engine (OfflineLicense.service & InitOffline) generating AES-256 + RSA sealed .pem certificates for air-gapped environments.",
+        "Built Express.js + MongoDB licensing APIs with JWT auth, rate-limiting, Stripe webhooks, Swagger OpenAPI docs, and GitHub Actions Docker CI/CD.",
+        "Maintained the public license-bb npm package along with Node.js, Java, and Python SDKs integrated across Veri5Now, Collabrix & Engage."
+      ],
+      image: licenseImg,
+      tags: ["React", "Node.js / Express", "MongoDB", "JWT", "Offline AES-256/RSA", "npm: license-bb", "Java & Python SDKs", "Stripe", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: false,
+      productUrl: "https://app.valydate4u.com/",
+      npmUrl: "https://www.npmjs.com/package/license-bb",
+      npmCommand: "npm i license-bb",
+    },
+    {
+      id: 7,
+      title: "Mobile Security SDKs & Banking Authenticators",
+      date: "2024 - Present",
+      description:
+        "Production banking authenticator apps and Passwordless FIDO2 / MFA SDKs published and maintained on Google Play Store & iOS App Store.",
+      frontendFeatures: [
+        "Published and maintained enterprise authenticator apps on Google Play Store & iOS App Store: Canadia Bank Authenticator, ACLEDA Bank Push, and Absolute Token.",
+        "Built native Android (Kotlin/Java) and iOS (Swift/Obj-C) biometric, QR, and transaction-signing UX flows."
+      ],
+      backendFeatures: [
+        "Engineered Passwordless FIDO2 authentication, Push MFA (Firebase FCM), and HOTP/TOTP/OCRAv2 soft-token verification integrations.",
+        "Implemented hardware-backed Face & Voice Biometrics, SwiftyRSA public-key cryptography, KeychainAccess vaulting, and Dockerized backend SDK CI/CD via GitHub Actions."
+      ],
+      image: mobileSecurity,
+      tags: ["Swift", "Kotlin", "Java", "Passwordless FIDO2", "Firebase Push", "HOTP/TOTP/OCRA", "SwiftyRSA", "Docker", "GitHub Actions CI/CD", "Play Store & App Store"],
+      category: "professional",
+      confidential: true,
+      storeLinks: [
+        { label: "Canadia Bank Auth (Play Store)", url: "https://play.google.com/store/apps/details?id=com.canadiabank.auth.android&hl=en_IN" },
+        { label: "ACLEDA Bank Push (Play Store)", url: "https://play.google.com/store/apps/details?id=com.bluebricks.acledapush&hl=en_IN" },
+        { label: "Absolute Token FIDO (Play Store)", url: "https://play.google.com/store/apps/details?id=com.bluebricks.absolutetoken&hl=en_IN" },
+      ],
+    },
+    {
+      id: 8,
+      title: "Axiom Protect 2.0, Passwordless & Security Agents",
+      date: "2024 - Present",
+      description:
+        "Full-stack enterprise IAM, FIDO2 passwordless auth, Browser Extension, Middleware Agent, File Logs Security Agent & PII Data Masking.",
+      frontendFeatures: [
+        "Built Next.js & React IAM portals (axiom-protect-2.0, axiom-user-portal) and the passwordless-bb-ui FIDO2 Login/Register/Approve widget.",
+        "Developed the Security Browser Extension for real-time client-side encryption, session protection, and live PII masking across web workflows.",
+        "Built admin compliance dashboards monitoring RBA risk scoring, SAML/OIDC SSO plugins, and security audit telemetry."
+      ],
+      backendFeatures: [
+        "Engineered the Middleware Agent and File Logs Security Agent for API request interception, tamper-evident security log monitoring, and compliance auditing.",
+        "Built NestJS data-masking pipelines to detect and redact PII across PDF (pdf-lib), DOCX (mammoth), and XLSX files.",
+        "Implemented SAML (@ampliflex/samlify) & OIDC SSO servers with JWT sessions, Firebase auth, and Dockerized GitHub Actions CI/CD pipelines."
+      ],
+      image: axiom,
+      tags: ["Next.js", "NestJS", "Browser Extension", "Middleware Agent", "File Logs Security Agent", "JWT / SAML / OIDC", "Data Masking", "Passwordless FIDO2", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: true,
+      productUrl: "https://access.axiomprotect.com:6651/",
+    },
+    {
+      id: 9,
+      title: "BlueBricks Corporate Platform & ROI Engine",
+      date: "2024 - Present",
+      description:
+        "Custom full-stack WordPress enterprise website, dynamic multi-currency ROI Calculator, resource gating, and automated Brevo CRM workflows.",
+      frontendFeatures: [
+        "Engineered a custom responsive WordPress theme (SCSS, CSS Grid & Flexbox, Vanilla JS) with modular product showcases and conversion landing pages.",
+        "Built an interactive multi-currency ROI Calculator (page-roi-calculator.php) with dynamic formula execution and base64-branded PDF report generation.",
+        "Created resource-gated datasheets, webinars, use-cases, and product showcase views across desktop and mobile."
+      ],
+      backendFeatures: [
+        "Built custom PHP & MySQL ($wpdb) persistence handlers, Custom Post Types (cpt-register.php), and nonce-protected WP Admin lead/ROI consoles with CSV export.",
+        "Integrated Brevo CRM REST APIs (bluebricks_send_to_brevo) auto-mapping contact & landing-page submissions into segmented lists with automated email replies.",
+        "Managed production deployments, Dockerized staging parity, and GitHub Actions CI/CD workflows."
+      ],
+      image: bbWpImg,
+      tags: ["WordPress", "PHP", "MySQL", "SCSS", "CSS Grid & Flexbox", "Brevo CRM API", "PDF Generation", "Docker", "GitHub Actions CI/CD"],
+      category: "professional",
+      confidential: false,
+      productUrl: "https://www.bluebricks.solutions/",
+    },
+  ];
+
+  // ---------- HOBBY PROJECTS (Live Apps & Full-Stack Builds) ----------
+  export const hobbyProjects = [
+    {
+      id: 9,
+      title: "Scribe — Collaborative Docs Editor",
+      date: "Hobby Project · Live",
+      description:
+        "Full-stack collaborative rich-text document workspace with multi-account sharing, .docx/.md/.txt import-export, Zen Mode, and live telemetry.",
+      frontendFeatures: [
+        "Built a rich-text editing studio supporting Headings, alignment, lists, multi-font typography switching (Sans, Serif, Monospace), Zen Mode, and Light/Dark themes.",
+        "Implemented document grids with Ownership/Shared filtering, live search/sorting, .txt/.md/.docx file upload (up to 5MB), and multi-format export (.txt, .md, .html).",
+        "Added auto-save status tracking, live word/character/read-time counters, and an email-based Share & Permission modal (Can edit / Can view)."
+      ],
+      backendFeatures: [
+        "Engineered a RESTful API backend deployed on Render powering workspace authentication, document CRUD, and role-based sharing permissions.",
+        "Deployed the frontend continuously on Netlify with seeded multi-user collaboration flows."
+      ],
+      image: scribeImg,
+      tags: ["React", "Rich Text Editor", "REST API", "File Upload (.docx/.md)", "RBAC Sharing", "Dark Mode", "Netlify", "Render"],
+      category: "hobby",
+      liveUrl: "https://scribe-docs-editor.netlify.app/",
+    },
+    {
+      id: 10,
+      title: "PayPulse — Global Salary & Analytics Hub",
+      date: "Hobby Project · Live",
+      description:
+        "Full-stack global compensation & payroll administration portal managing 10,000+ employee records across 7 countries with live SQL analytics.",
+      frontendFeatures: [
+        "Built a Material UI & Recharts compensation dashboard with multi-currency roster management (USD, EUR, INR, JPY, GBP, SGD, CAD), CSV export, and department/country filters.",
+        "Created an interactive Compensation Slip & Attendance Calculator (auto-synced paid/unpaid leave, bonuses, subsidies, country deductions) plus a Salary Revision Audit Trail.",
+        "Built a Pay Insights & Analytics suite featuring P10–P90 percentile distribution charts, role pay bands, and interactive ±15%/±20%/±25% outlier detection."
+      ],
+      backendFeatures: [
+        "Engineered a SQL-backed REST API hosted on Render computing live database aggregations, FX normalization, percentile benchmarks, and audit-logged salary revisions.",
+        "Added role-guarded HR login with a one-click Guest Demo session deployed on Netlify."
+      ],
+      image: paypulseImg,
+      tags: ["React", "Material UI", "Recharts", "SQL Analytics", "REST API", "CSV Export", "FX Normalization", "Netlify", "Render"],
+      category: "hobby",
+      liveUrl: "https://paypulse-salary-management.netlify.app/#roster",
+    },
+    {
+      id: 11,
+      title: "E-Commerce Web Application (MERN)",
+      date: "Aug 2022 - Oct 2022",
+      description: "Full-stack e-commerce platform with product browsing, order management, and admin CRUD functionalities.",
+      features: [
+        "Developed full-stack architecture using MongoDB, Express, React, and Node.js.",
+        "Implemented user authentication and order tracking systems.",
+        "Built admin dashboards for managing products and user data.",
+        "Integrated Stripe for secure payment processing."
+      ],
+      image: nskgif,
+      tags: ["React Js", "Redux", "MongoDB", "Node Js", "Express Js", "Stripe API", "Postman"],
+      category: "hobby",
+      github: "https://github.com/archanasekar-19",
+    },
+  ];
+
+  // ---------- ACADEMIC & RESEARCH PROJECTS ----------
+  export const academicProjects = [
+    {
+      id: 12,
+      title: "Fake News Detection Using Machine Learning",
+      date: "Dec 2022",
+      description: "Research-based ML model to detect real and fake news using a labelled Kaggle dataset. Published at IEEE ICCCI 2023.",
+      features: [
+        "Extracted text, sentiment, and linguistic features using Spacy and Unidecode.",
+        "Trained Random Forest, Naive Bayes, and SVM classification models.",
+        "Built an ensemble model via majority voting across the three independent models.",
+        "Achieved high accuracy and published research paper at IEEE ICCCI 2023."
+      ],
+      image: fake,
+      tags: ["Python", "Scikit-learn", "Pandas", "Numpy", "Spacy", "Ensemble Learning"],
+      category: "academic",
+      paper: "https://ieeexplore.ieee.org/document/10128339"
+    },
+    {
+      id: 13,
+      title: "Tuberculosis Detection Using Deep Learning",
+      date: "Nov 2022 - Jan 2023",
+      description: "Research-based deep learning model for automated tuberculosis detection from chest X-ray imaging data.",
+      features: [
+        "Implemented CNN architectures including DenseNet121 and EfficientNetB6.",
+        "Preprocessed and augmented chest X-ray images from a Kaggle dataset.",
+        "Classified patterns and textures associated with tuberculosis.",
+        "Evaluated model performance using Matplotlib and Seaborn visualizations."
+      ],
+      image: tub,
+      tags: ["Python", "Tensorflow", "Keras", "CNN", "Computer Vision", "Matplotlib", "Seaborn"],
+      category: "academic",
+    },
+    {
+      id: 14,
+      title: "DoodleDart",
+      date: "Jan 2024",
+      description: "Notes Taking App with Google account integration and CRUD capabilities.",
+      features: [
+        "Built a native Android application using Kotlin and Java.",
+        "Integrated Firebase Authentication for Google account login.",
+        "Implemented full CRUD operations for managing user notes.",
+        "Designed a custom Splash Screen and navigation menu."
+      ],
+      image: doodledart,
+      tags: ["Java", "Kotlin", "Android Studio", "Firebase Auth", "Firestore"],
+      category: "academic",
+    },
+    {
+      id: 15,
+      title: "Society Grievances Dashboard",
+      date: "Sep 2021",
+      description: "A desktop application allowing society residents to post complaints for authorities to manage.",
+      features: [
+        "Developed a GUI using Java Swing components.",
+        "Designed and integrated a MySQL database for storing complaints.",
+        "Implemented role-based views for residents and authorities.",
+        "Built CRUD functionality for complaint management and resolution tracking."
+      ],
+      image: swing,
+      tags: ["Java", "Java Swing", "MySQL", "JDBC", "Eclipse"],
+      category: "academic",
+    },
   ];
   
   export const TimeLineData = [

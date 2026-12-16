@@ -323,8 +323,7 @@ export const Bio = {
             "https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg",
         },
         { name: "OpenCV / MediaPipe", image: "https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" },
-        { name: "Document Forensics & Heatmaps", image: "" },
-        { name: "PaddleOCR / YOLOv10 / FAISS", image: "" },
+        { name: "OCR Forensics & Heatmaps", image: "" },
         { name: "NLP & CNN Architectures", image: "" },
       ],
     },
@@ -585,23 +584,23 @@ export const Bio = {
       title: "Veri5Now Forensics — OCR & Tamper Detection",
       date: "2024 - Present",
       description:
-        "FastAPI microservice powering Veri5Now's automated OCR & document fraud verification across digital vector PDFs, scanned PDFs, and images with forensic heatmaps.",
+        "FastAPI OCR & document tamper-detection service integrated into Veri5Now with Pydantic validation, forensic data modelling, configurable thresholds, and heatmap reporting.",
       leftLayerTitle: "FastAPI, Pydantic & Data Modelling",
       rightLayerTitle: "Forensics, Heatmaps & Config",
       frontendFeatures: [
-        "Built the FastAPI + Uvicorn ASGI REST service (/tamper-detector, /analyze, /templates/learn, /templates/add, /templates/identify) with Swagger UI & ReDoc OpenAPI specs.",
-        "Enforced strict Pydantic BaseModel validation (TamperRequest, TemplateSchema), multipart/JSON dependency parsing, magic-byte MIME routing, and Laplacian blur quality gating.",
-        "Designed institutional Golden Template data models (metadata_rules, font_rules, layout_versions) for deterministic bank-statement and invoice profiling.",
-        "Built a FAISS 1280-d EfficientNet-B0 vector vault (document_vault.index & .json) paired with PaddleOCR arithmetic verification and Benford's Law Chi-Square checks."
+        "Integrated Veri5Now document uploads and URLs with the FastAPI OCR & tamper-detection service (/tamper-detector, /analyze, template endpoints) and Swagger/ReDoc specs.",
+        "Worked with Pydantic BaseModel schemas (TamperRequest, TemplateSchema) and NestJS DTO validation (DetectTamperingDto, ForensicConfigDto) for strict payload validation.",
+        "Modelled and normalized forensic report records, template JSON structures, risk tiers, and per-check pass/fail results for Veri5Now persistence and list/detail views.",
+        "Implemented license-feature gating, file-size validation alerts, navigation updates, and upload/list workflows in Veri5Now's tampering-detection module."
       ],
       backendFeatures: [
-        "Implemented Digital Vector PDF forensics (PyMuPDF & pdfplumber) detecting font subset mismatches, sub-pixel baseline jitter, unflattened layers, vector white-outs, %%EOF incremental updates, and producer/date deltas.",
-        "Engineered Scanned & Image forensics (UniversalForensics) combining Error Level Analysis (ELA), ORB Hamming copy-move cloning, Laplacian 64F noise variance, and YOLOv10 (doclayout_yolo) layout checks.",
-        "Ran parallel 512x512 sliding-window tile inference via ThreadPoolExecutor on EfficientNet-B6 + UNet++ (PyTorch) to localize raster splicing and inpainting masks.",
-        "Synthesized Base64 COLORMAP_JET splicing heatmaps, bounding-box & copy-move visual evidence overlays for Veri5Now, governed by YACS CfgNode (config.py), env.py, and configurable thresholds."
+        "Collaborated on integrating hybrid PDF & scanned-image forensic check outputs (font/metadata anomalies, ELA, copy-move, and OCR checks) into Veri5Now's verdict pipeline.",
+        "Wired configurable forensic engine settings (profile presets, algorithm enable toggles, severity weights, and fail/review thresholds) between the config panel and backend.",
+        "Integrated Base64 forensic evidence overlays and splicing heatmaps into Veri5Now's TamperingForensicReport UI with report padding and preview refinements.",
+        "Supported service configuration, OpenAPI endpoint testing, and threshold configuration for document quality and verdict reporting."
       ],
       image: docForensicsImg,
-      tags: ["FastAPI", "Pydantic", "Data Modelling", "Document Forensics", "Heatmaps", "YACS Config", "PaddleOCR", "PyMuPDF / pdfplumber", "OpenCV / ELA / ORB", "PyTorch (UNet++)", "YOLOv10", "FAISS"],
+      tags: ["FastAPI", "Pydantic", "Data Modelling", "Forensic Config", "Heatmaps", "OCR Forensics", "NestJS DTOs", "Next.js", "Swagger OpenAPI", "License Gating"],
       category: "professional",
       confidential: true,
     },

@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/archu-portfolio/static/css/main.fe8e2bf9.css",
-    "main.js": "/archu-portfolio/static/js/main.1e50e754.js",
+    "main.js": "/archu-portfolio/static/js/main.e30e64db.js",
     "static/media/doodledart-gif.gif": "/archu-portfolio/static/media/doodledart-gif.487ac39d8c72b4f935f3.gif",
     "static/media/nsk-gif.gif": "/archu-portfolio/static/media/nsk-gif.be6ea32eb6f256d65413.gif",
     "static/media/intern-letter.jpg": "/archu-portfolio/static/media/intern-letter.a90b6febcc923e79780a.jpg",
@@ -10,6 +10,7 @@
     "static/media/Screenshot (40).png": "/archu-portfolio/static/media/Screenshot (40).6b2f05fcafe6d09cc4ef.png",
     "static/media/achu.jpg": "/archu-portfolio/static/media/achu.6ad39196bac51873eb17.jpg",
     "static/media/kmhsslogo.png": "/archu-portfolio/static/media/kmhsslogo.b86da03b43980c5c022c.png",
+    "static/media/document-forensics.svg": "/archu-portfolio/static/media/document-forensics.e64299654cf47d58cbfcf1f9918c77b6.svg",
     "index.html": "/archu-portfolio/index.html",
     "static/media/bluebricks-wp.svg": "/archu-portfolio/static/media/bluebricks-wp.e14fb36dae2fe25eebec811fdcb48cb1.svg",
     "static/media/scribe-docs.svg": "/archu-portfolio/static/media/scribe-docs.26f0e55adfecd9e543621c16dca61654.svg",
@@ -23,10 +24,10 @@
     "static/media/axiom.svg": "/archu-portfolio/static/media/axiom.29f5f6ed117261212244d2aa56f8af24.svg",
     "static/media/collabrix.svg": "/archu-portfolio/static/media/collabrix.462d04ac88876b322ec129fe697246ad.svg",
     "main.fe8e2bf9.css.map": "/archu-portfolio/static/css/main.fe8e2bf9.css.map",
-    "main.1e50e754.js.map": "/archu-portfolio/static/js/main.1e50e754.js.map"
+    "main.e30e64db.js.map": "/archu-portfolio/static/js/main.e30e64db.js.map"
   },
   "entrypoints": [
     "static/css/main.fe8e2bf9.css",
-    "static/js/main.1e50e754.js"
+    "static/js/main.e30e64db.js"
   ]
 }

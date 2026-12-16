@@ -150,7 +150,7 @@ const HeroSection = () => {
             </MetricCard>
             <MetricCard>
               <MetricValue>
-                9<span>+</span>
+                10<span>+</span>
               </MetricValue>
               <MetricLabel>Enterprise SaaS Products &amp; SDKs</MetricLabel>
             </MetricCard>
@@ -209,7 +209,7 @@ const HeroSection = () => {
                     <FocusIcon><FiServer /></FocusIcon>
                     <FocusText>
                       <FocusTitle>Backend, Databases &amp; Multi-Cloud CI/CD</FocusTitle>
-                      <FocusSub>Node.js, NestJS, ASP.NET Core, MySQL, MS-SQL, PostgreSQL, MongoDB, JWT, Kafka/RabbitMQ, AWS/GCP/Azure/Firebase, GitHub Actions</FocusSub>
+                      <FocusSub>Node.js, NestJS, Python, FastAPI, Pydantic, ASP.NET Core, MySQL, MS-SQL, PostgreSQL, MongoDB, JWT, Kafka/RabbitMQ, AWS/GCP/Azure/Firebase, GitHub Actions</FocusSub>
                     </FocusText>
                   </FocusLeft>
                 </FocusItem>

@@ -17,6 +17,7 @@ import licenseImg from '../images/professional/license-bb.svg';
 import scribeImg from '../images/professional/scribe-docs.svg';
 import paypulseImg from '../images/professional/paypulse.svg';
 import bbWpImg from '../images/professional/bluebricks-wp.svg';
+import docForensicsImg from '../images/professional/document-forensics.svg';
 
 const bluebricksLogo = `${process.env.PUBLIC_URL}/companies/bluebricks-logo.png`;
 const vuramLogoDark = `${process.env.PUBLIC_URL}/companies/vuram-logo-dark.svg`;
@@ -191,6 +192,7 @@ export const Bio = {
             "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg",
         },
         { name: "RESTful & Webhook APIs", image: "" },
+        { name: "Pydantic & Data Modelling", image: "" },
         { name: "JWT / OAuth / SAML", image: "" },
         { name: "WebSocket / WebRTC", image: "" },
         { name: "Microservices", image: "" },
@@ -320,11 +322,9 @@ export const Bio = {
           image:
             "https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg",
         },
-        {
-          name: "OpenCV / MediaPipe",
-          image:
-            "https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg",
-        },
+        { name: "OpenCV / MediaPipe", image: "https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" },
+        { name: "Document Forensics & Heatmaps", image: "" },
+        { name: "PaddleOCR / YOLOv10 / FAISS", image: "" },
         { name: "NLP & CNN Architectures", image: "" },
       ],
     },
@@ -433,12 +433,13 @@ export const Bio = {
       company: "BlueBricks Technologies Pvt. Ltd.",
       location: "Pune (Remote)",
       date: "Apr 2024 - Present",
-      desc: "Engineering production fintech & AI SaaS products equally across Frontend (React.js, Next.js, TypeScript), Backend (Node.js, NestJS, ASP.NET Core, Microservices, Kafka/RabbitMQ/BullMQ), AI Workflows (OTAA BPMN, LangGraph, MCP, Sonic eKYC), BlueBricks License offline/cloud licensing & public npm SDKs (sonic-widget, license-bb), corporate WordPress/Brevo automation, banking authenticator apps, and Dockerized multi-service GitHub Actions CI/CD pipelines.",
+      desc: "Engineering production fintech & AI SaaS products equally across Frontend (React.js, Next.js, TypeScript), Backend (Node.js, NestJS, FastAPI/Python, ASP.NET Core, Microservices, Kafka/RabbitMQ/BullMQ), AI Workflows & Document Forensics (OTAA BPMN, LangGraph, MCP, Sonic eKYC, Veri5Now OCR Tamper Detection), BlueBricks License offline/cloud licensing & public npm SDKs (sonic-widget, license-bb), corporate WordPress/Brevo automation, banking authenticator apps, and Dockerized multi-service GitHub Actions CI/CD pipelines.",
       skills: [
         "React.js",
         "Next.js",
         "Node.js",
         "NestJS",
+        "FastAPI / Pydantic",
         "ASP.NET Core",
         "JWT / OAuth",
         "MongoDB / PostgreSQL / MySQL / MS-SQL",
@@ -564,7 +565,7 @@ export const Bio = {
       backendFeatures: [
         "Engineered NestJS microservices (backend, sign-service, mail-service, bulk-generator, webhook) communicating via RabbitMQ and JWT auth strategies.",
         "Built Aadhaar eSign backend pipelines (aadhaar.service.ts), e-Sign AcroForm PDF stamping (sign-service), and license-gated fillable PDF zip generation (fill.service.ts).",
-        "Integrated Xero, Twilio Video, WhatsApp, AWS S3, Google Generative AI PDF summarization, ClamAV scanning, and GitHub Actions multi-service Docker CI/CD."
+        "Integrated the FastAPI Document Forensics & OCR Tamper Detection service, Xero, Twilio Video, WhatsApp, AWS S3, Google Generative AI PDF summarization, ClamAV scanning, and GitHub Actions Docker CI/CD."
       ],
       image: veri5now,
       tags: ["Next.js", "NestJS Microservices", "Aadhaar eSign", "Fillable PDFs", "Tiptap", "JWT", "RabbitMQ", "AWS S3", "Azure MSAL", "Docker", "GitHub Actions CI/CD"],
@@ -574,6 +575,29 @@ export const Bio = {
       demos: [
         { label: "eSign & Document Demo", url: "https://youtu.be/5PH_0V6aYTs?list=PL0YWyeK4uph1xNPAOBSwH8apAkKX3T3F6", platform: "youtube" },
       ],
+    },
+    {
+      id: 10,
+      title: "Veri5Now Forensics — OCR & Tamper Detection",
+      date: "2024 - Present",
+      description:
+        "FastAPI microservice powering Veri5Now's automated OCR & document fraud verification across digital vector PDFs, scanned PDFs, and images with forensic heatmaps.",
+      leftLayerTitle: "FastAPI, Pydantic & Data Modelling",
+      rightLayerTitle: "Forensics, Heatmaps & Config",
+      frontendFeatures: [
+        "Built the FastAPI + Uvicorn ASGI REST service (/tamper-detector, /analyze, /templates/learn, /templates/add, /templates/identify) with Swagger UI & ReDoc OpenAPI specs.",
+        "Enforced strict Pydantic BaseModel validation (TamperRequest, TemplateSchema), multipart/JSON dependency parsing, magic-byte MIME routing, and Laplacian blur quality gating.",
+        "Designed institutional Golden Template data models (metadata_rules, font_rules, layout_versions) and a FAISS 1280-d EfficientNet-B0 vector vault paired with PaddleOCR arithmetic & Benford's Law checks."
+      ],
+      backendFeatures: [
+        "Implemented Digital Vector PDF forensics (PyMuPDF & pdfplumber) detecting font subset mismatches, sub-pixel baseline jitter, unflattened layers, vector white-outs, %%EOF incremental updates, and producer/date deltas.",
+        "Engineered Scanned & Image forensics (UniversalForensics) combining Error Level Analysis (ELA), ORB Hamming copy-move cloning, Laplacian 64F noise variance, YOLOv10 layout verification, and parallel 512x512 EfficientNet-B6 + UNet++ inference.",
+        "Synthesized Base64 Jet colormap splicing heatmaps, bounding-box & copy-move visual evidence overlays for Veri5Now, governed by YACS CfgNode configuration and environment/threshold configs."
+      ],
+      image: docForensicsImg,
+      tags: ["FastAPI", "Pydantic", "Data Modelling", "Document Forensics", "Heatmaps", "YACS Config", "PaddleOCR", "PyMuPDF / pdfplumber", "OpenCV / ELA / ORB", "PyTorch (UNet++)", "YOLOv10", "FAISS"],
+      category: "professional",
+      confidential: true,
     },
     {
       id: 3,

@@ -335,7 +335,7 @@ const ProjectDetails = ({ openModal, setOpenModal }) => {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px' }}>
               {project.frontendFeatures && (
                 <FeaturesContainer>
-                  <FeaturesTitle>Frontend &amp; Client UX</FeaturesTitle>
+                  <FeaturesTitle>{project.leftLayerTitle || 'Frontend & Client UX'}</FeaturesTitle>
                   {project.frontendFeatures.map((feature, index) => (
                     <FeatureItem key={index}>
                       <CheckIcon>
@@ -348,7 +348,7 @@ const ProjectDetails = ({ openModal, setOpenModal }) => {
               )}
               {project.backendFeatures && (
                 <FeaturesContainer>
-                  <FeaturesTitle>Backend, APIs &amp; DevOps</FeaturesTitle>
+                  <FeaturesTitle>{project.rightLayerTitle || 'Backend, APIs & DevOps'}</FeaturesTitle>
                   {project.backendFeatures.map((feature, index) => (
                     <FeatureItem key={index}>
                       <CheckIcon>

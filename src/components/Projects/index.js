@@ -311,7 +311,7 @@ const Projects = ({ setOpenModal }) => {
                   {activeProject.frontendFeatures && (
                     <LayerCard>
                       <LayerHeader>
-                        <FiLayout size={13} /> Frontend &amp; Client UX
+                        <FiLayout size={13} /> {activeProject.leftLayerTitle || 'Frontend & Client UX'}
                       </LayerHeader>
                       {activeProject.frontendFeatures.map((feature, index) => (
                         <FeatureItem key={index}>
@@ -327,7 +327,7 @@ const Projects = ({ setOpenModal }) => {
                   {activeProject.backendFeatures && (
                     <LayerCard>
                       <LayerHeader>
-                        <FiServer size={13} /> Backend, APIs &amp; CI/CD
+                        <FiServer size={13} /> {activeProject.rightLayerTitle || 'Backend, APIs & CI/CD'}
                       </LayerHeader>
                       {activeProject.backendFeatures.map((feature, index) => (
                         <FeatureItem key={index}>

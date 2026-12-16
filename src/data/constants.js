@@ -532,13 +532,15 @@ export const Bio = {
         "Full-stack no-code/low-code BPMN orchestration product powering autonomous AI agents, dynamic survey forms, and multi-provider LLM pipelines.",
       frontendFeatures: [
         "Built the visual BPMN process studio in Next.js using bpmn-js, @bpmn-io/properties-panel, and diagram-js-minimap.",
-        "Embedded @monaco-editor/react for live script authoring, human-in-the-loop approvals, and SurveyJS trigger-based form builders.",
-        "Implemented CASL RBAC permissions, TanStack Query, Redux Toolkit, and MUI X Data Grid Premium analytics."
+        "Embedded @monaco-editor/react for live script authoring, human-in-the-loop (HITL) approval queues, and SurveyJS trigger-based form builders.",
+        "Implemented CASL RBAC permissions, TanStack Query, Redux Toolkit, and MUI X Data Grid Premium execution analytics.",
+        "Built Prompt Management studios, RAG knowledge-base uploaders, and the embedded OTAA App Suite connector marketplace."
       ],
       backendFeatures: [
-        "Engineered NestJS + TypeScript microservices with JWT & API-key authentication, Redis, and BullMQ distributed job queues.",
-        "Built enterprise 3rd-party integration handlers for Twilio, Salesforce, HubSpot, Stripe, GitHub, Zoho, Merge.dev, and Firebase.",
-        "Orchestrated LangChain, LangGraph, MCP, PostgreSQL (pgvector) RAG, and multi-LLM nodes (Anthropic, OpenAI, AWS Bedrock, GCP VertexAI) with GitHub Actions Docker CI/CD."
+        "Engineered a 48-module NestJS + TypeScript platform with global JwtAuthGuard, ScopesGuard, AuditInterceptor, RequestIdMiddleware, Redis, and BullMQ queues.",
+        "Built enterprise OAuth & 3rd-party integration handlers for Twilio, Salesforce, HubSpot, Stripe, GitHub, Zoho, Merge.dev, and Firebase.",
+        "Orchestrated LangChain, LangGraph, MCP, PostgreSQL (pgvector) RAG, and multi-LLM nodes (Anthropic, OpenAI, AWS Bedrock, GCP VertexAI).",
+        "Configured Dockerized multi-stage deployments and automated GitHub Actions CI/CD workflows."
       ],
       image: aiWorkflow,
       tags: ["Next.js", "NestJS", "bpmn-js", "JWT", "LangGraph", "MCP", "BullMQ", "pgvector", "Firebase", "GCP VertexAI", "Docker", "GitHub Actions CI/CD"],
@@ -559,13 +561,15 @@ export const Bio = {
         "Full-stack enterprise eSign, Aadhaar digital signature, eAgreement/fillable PDF, and video KYC product powered by NestJS microservices.",
       frontendFeatures: [
         "Built eSign & embedded iframe signing flows, drag-and-drop PDF signature/annotation placement, and eAgreement fillable PDF creators (pdf-lib, html2pdf.js).",
-        "Developed a collaborative Tiptap Rich Text & Template Editor alongside Document Tamper Detection and real-time Video Sign (@jitsi/react-sdk).",
-        "Integrated cloud pickers & SSO for Microsoft OneDrive (@azure/msal-react), Google Drive, Dropbox, and SimpleWebAuthn passwordless signing."
+        "Developed a collaborative Tiptap Rich Text & Template Editor alongside Document Tamper Detection previews and real-time Video Sign (@jitsi/react-sdk).",
+        "Integrated cloud pickers & SSO for Microsoft OneDrive (@azure/msal-react), Google Drive, Dropbox, and SimpleWebAuthn passwordless signing.",
+        "Built the Veri5Now Admin Panel, reusable signing templates, audit-trail viewers, and bulk document generation dashboards."
       ],
       backendFeatures: [
-        "Engineered NestJS microservices (backend, sign-service, mail-service, bulk-generator, webhook) communicating via RabbitMQ and JWT auth strategies.",
+        "Engineered NestJS microservices (backend, sign-service, mail-service, veri5now-bulk-generator, webhook) communicating via RabbitMQ and JWT auth strategies.",
         "Built Aadhaar eSign backend pipelines (aadhaar.service.ts), e-Sign AcroForm PDF stamping (sign-service), and license-gated fillable PDF zip generation (fill.service.ts).",
-        "Integrated the FastAPI Document Forensics & OCR Tamper Detection service, Xero, Twilio Video, WhatsApp, AWS S3, Google Generative AI PDF summarization, ClamAV scanning, and GitHub Actions Docker CI/CD."
+        "Integrated the FastAPI Document Forensics & OCR Tamper Detection service, Google Generative AI PDF summarization, and ClamAV virus scanning.",
+        "Connected Xero, Twilio Video, WhatsApp notifications, AWS S3 document storage, and GitHub Actions multi-service Docker CI/CD."
       ],
       image: veri5now,
       tags: ["Next.js", "NestJS Microservices", "Aadhaar eSign", "Fillable PDFs", "Tiptap", "JWT", "RabbitMQ", "AWS S3", "Azure MSAL", "Docker", "GitHub Actions CI/CD"],
@@ -587,12 +591,14 @@ export const Bio = {
       frontendFeatures: [
         "Built the FastAPI + Uvicorn ASGI REST service (/tamper-detector, /analyze, /templates/learn, /templates/add, /templates/identify) with Swagger UI & ReDoc OpenAPI specs.",
         "Enforced strict Pydantic BaseModel validation (TamperRequest, TemplateSchema), multipart/JSON dependency parsing, magic-byte MIME routing, and Laplacian blur quality gating.",
-        "Designed institutional Golden Template data models (metadata_rules, font_rules, layout_versions) and a FAISS 1280-d EfficientNet-B0 vector vault paired with PaddleOCR arithmetic & Benford's Law checks."
+        "Designed institutional Golden Template data models (metadata_rules, font_rules, layout_versions) for deterministic bank-statement and invoice profiling.",
+        "Built a FAISS 1280-d EfficientNet-B0 vector vault (document_vault.index & .json) paired with PaddleOCR arithmetic verification and Benford's Law Chi-Square checks."
       ],
       backendFeatures: [
         "Implemented Digital Vector PDF forensics (PyMuPDF & pdfplumber) detecting font subset mismatches, sub-pixel baseline jitter, unflattened layers, vector white-outs, %%EOF incremental updates, and producer/date deltas.",
-        "Engineered Scanned & Image forensics (UniversalForensics) combining Error Level Analysis (ELA), ORB Hamming copy-move cloning, Laplacian 64F noise variance, YOLOv10 layout verification, and parallel 512x512 EfficientNet-B6 + UNet++ inference.",
-        "Synthesized Base64 Jet colormap splicing heatmaps, bounding-box & copy-move visual evidence overlays for Veri5Now, governed by YACS CfgNode configuration and environment/threshold configs."
+        "Engineered Scanned & Image forensics (UniversalForensics) combining Error Level Analysis (ELA), ORB Hamming copy-move cloning, Laplacian 64F noise variance, and YOLOv10 (doclayout_yolo) layout checks.",
+        "Ran parallel 512x512 sliding-window tile inference via ThreadPoolExecutor on EfficientNet-B6 + UNet++ (PyTorch) to localize raster splicing and inpainting masks.",
+        "Synthesized Base64 COLORMAP_JET splicing heatmaps, bounding-box & copy-move visual evidence overlays for Veri5Now, governed by YACS CfgNode (config.py), env.py, and configurable thresholds."
       ],
       image: docForensicsImg,
       tags: ["FastAPI", "Pydantic", "Data Modelling", "Document Forensics", "Heatmaps", "YACS Config", "PaddleOCR", "PyMuPDF / pdfplumber", "OpenCV / ELA / ORB", "PyTorch (UNet++)", "YOLOv10", "FAISS"],
@@ -606,14 +612,16 @@ export const Bio = {
       description:
         "Full-stack Partner Relationship Management, ticketing, automated quotation engine, and biometric attendance suite with MCP support.",
       frontendFeatures: [
-        "Architected Next.js portal modules for Zendesk-style ticketing, partner onboarding, shift/leave calendars (@fullcalendar/react), and MUI X Data Grid views.",
-        "Built dynamic quotation & rich-text workflows using React Quill, TanStack Query, Google Maps, and multi-tier CASL RBAC.",
-        "Paired the web portal with the Collabrix-bio-ATD biometric mobile attendance experience."
+        "Architected Next.js portal and admin modules for Zendesk-style ticketing, partner onboarding, shift/leave calendars (@fullcalendar/react), and MUI X Data Grid views.",
+        "Built dynamic quotation & rich-text approval workflows using React Quill, TanStack Query, Google Maps geo-fencing, and multi-tier CASL RBAC.",
+        "Paired the web portal with the Collabrix-bio-ATD & Collabrix-ATD-android biometric mobile attendance experience.",
+        "Created live attendance telemetry, payroll/shift reconciliation views, and multi-organization partner dashboards."
       ],
       backendFeatures: [
-        "Built NestJS APIs with JWT & OAuth guards, automated DOCX/PDF quotation rendering (docxtemplater, Puppeteer), and ClamAV file scanning.",
+        "Built NestJS APIs (backend & mail-service) with JWT & OAuth guards, automated DOCX/PDF quotation rendering (docxtemplater, Puppeteer), and ClamAV file scanning.",
         "Integrated Firebase Admin push notifications, Microsoft Graph, Google Auth, AWS S3, Redis caching, and RabbitMQ async workers.",
-        "Added @modelcontextprotocol/sdk (MCP) AI endpoints and automated Docker image builds via GitHub Actions CI/CD."
+        "Added @modelcontextprotocol/sdk (MCP) AI endpoints enabling conversational ticketing, attendance queries, and partner lookups.",
+        "Configured Nginx reverse-proxy routing, Docker Compose stacks, and automated Docker image builds via GitHub Actions CI/CD."
       ],
       image: collabrix,
       tags: ["Next.js", "NestJS", "JWT / OAuth", "Firebase", "Azure MS Graph", "MCP SDK", "FullCalendar", "RabbitMQ", "AWS S3", "Docker", "GitHub Actions CI/CD"],
@@ -631,13 +639,16 @@ export const Bio = {
       description:
         "Embeddable zero-friction eKYC identity verification widget published on npm & jsDelivr CDN with on-device AI face, liveness & document capture.",
       frontendFeatures: [
-        "Built and maintain the public sonic-widget npm package & UMD CDN bundle, embeddable via a single <script> tag on any partner site.",
-        "Implemented real-time on-device computer vision for liveness, selfie, head/hand, and document capture using MediaPipe Tasks Vision & TensorFlow.js.",
-        "Engineered live webcam cropping (react-cropper), RecordRTC capture, TTS voice prompts, FingerprintJS telemetry, and reCAPTCHA v3."
+        "Built and maintain the public sonic-widget npm package & UMD CDN bundle (plus sonic-mobile-widget), embeddable via a single <script> tag with dynamic white-label brandConfig theming.",
+        "Implemented real-time on-device computer vision for liveness, blink/eye-open thresholds, selfie, head/hand gestures, and document capture using MediaPipe Tasks Vision, TensorFlow.js & COCO-SSD.",
+        "Engineered desktop-to-mobile QR handoff (MobileQrModal), live webcam cropping (react-cropper), RecordRTC video capture, TTS voice prompts (speak-tts), and English/Malay localization.",
+        "Added Service Worker caching for ML model weights, camera & geolocation permission modals, internet speed diagnostics, FingerprintJS telemetry, and reCAPTCHA v3."
       ],
       backendFeatures: [
-        "Integrated backend verification APIs for document OCR matching, face verification scores, session tokens (JWT), and audit logging.",
-        "Supported multi-channel widget configuration (web & SonicMobileWidget) with client key validation, webhook callbacks, and Dockerized GitHub Actions CI/CD builds."
+        "Integrated backend verification APIs for document OCR matching, face verification scores, IP/geolocation intelligence, and JWT-authenticated eKYC session lifecycles.",
+        "Implemented rate-limited OTP registration code verification (regCodeRateLimit) with encrypted passphrase checks, countdown timers, and automated developer error-log emailing.",
+        "Supported multi-channel widget configuration (web & SonicMobileWidget) with client key validation, policy-driven step orchestration, and webhook result callbacks.",
+        "Configured Vite UMD/ESM library builds with CSS-in-JS injection and Dockerized GitHub Actions CI/CD deployment pipelines."
       ],
       image: sonicImg,
       tags: ["React", "npm: sonic-widget", "TensorFlow.js", "MediaPipe Vision", "FingerprintJS", "JWT", "RecordRTC", "Docker", "GitHub Actions CI/CD"],
@@ -656,13 +667,16 @@ export const Bio = {
       description:
         "Full-stack visual bot-flow builder and embeddable omnichannel chat widget supporting WhatsApp, Telegram, AI web scraping & live video.",
       frontendFeatures: [
-        "Engineered the interactive drag-and-drop conversation builder in Next.js using React Flow with real-time Socket.IO flow previews.",
-        "Built a customizable glassmorphism widget skinning engine (chatbot-widget-js), FullCalendar slot booking, Jitsi video handoff, and WordPress plugin."
+        "Engineered the interactive drag-and-drop conversation flow builder in Next.js using React Flow with custom alias attributes, fallback rules, and real-time Socket.IO previews.",
+        "Built a customizable glassmorphism web chat widget (chatbot-widget) with FullCalendar slot booking, Jitsi live video handoff, and an official WordPress plugin.",
+        "Developed the Engage Admin & BI Reporting portal featuring Recharts/ApexCharts analytics (TTFR KPIs, channel breakdown, geo/device reports, CSV/PDF exports) and eCommerce order views.",
+        "Built AI knowledge-curation interfaces for uploading PDF/DOCX/TXT docs, managing bulk Q&A banks, reviewing AI-derived articles, and inspecting live agent transcripts."
       ],
       backendFeatures: [
-        "Developed NestJS backend services (chatbot-backend-oracle & chatbot-scraper) with JWT auth, Redis Pub/Sub propagation, and webhook dispatchers.",
-        "Integrated 3rd-party APIs: WhatsApp Business API, Telegram (telegraf), Viber, LinkedIn, Facebook, Gmail, Microsoft Azure MSAL/Graph, Google Calendar, and Stripe.",
-        "Built an automated AI web scraper (Puppeteer, tiktoken, OpenAI) and GitHub Actions Docker CI/CD pipelines."
+        "Developed NestJS backend services (chatbot-backend-oracle & chatbot-scraper) with JWT auth, Redis Pub/Sub propagation, lowest-load live agent assignment, and webhook dispatchers.",
+        "Integrated omnichannel APIs: WhatsApp Business API & Channel Broadcasting, Telegram (telegraf), Viber, LinkedIn, Facebook, Gmail, Azure MSAL/Graph, Google Calendar, and Stripe.",
+        "Built an automated AI web scraper (Puppeteer, domParser, tiktoken, OpenAI) crawling sitemaps/URLs to derive structured Q&A pairs and train organization-scoped knowledge bases.",
+        "Implemented eCommerce order & delivery address workflows, scheduled channel broadcasts, license-based org gating, Nginx reverse proxy routing, and GitHub Actions Docker CI/CD."
       ],
       image: engagebot,
       tags: ["Next.js", "NestJS", "React Flow", "JWT", "WhatsApp / Telegram", "Azure MSAL", "Stripe / Google Cal", "OpenAI Scraper", "Redis", "Docker", "GitHub Actions CI/CD"],
@@ -680,13 +694,16 @@ export const Bio = {
       description:
         "Full-stack enterprise software licensing engine supporting air-gapped offline .pem certificates (AES-256 + RSA), cloud entitlements & multi-language SDKs.",
       frontendFeatures: [
-        "Built the React licensing console and interactive API Playground (Initialize, InitOffline, GetFeatures, UpdateLicense, AesRsaPage).",
-        "Implemented client/operator portals with Chart.js analytics, Excel report exports, and Stripe checkout workflows."
+        "Built the React + Material UI licensing console and interactive API Playground (Initialize, InitOffline, GetFeatures, UpdateLicense, AesRsaPage) with React Hook Form & JWT/JOSE decoding.",
+        "Implemented operator and client self-service portals with Chart.js usage analytics, ExcelJS report exports, phone/country validation, and Google reCAPTCHA v3 protection.",
+        "Created admin management consoles for product feature entitlements, organization seat quotas, device activations, and Stripe subscription/upgrade checkouts.",
+        "Built live license inspection views to decode RSA + AES-256 signed .pem offline payloads and verify feature flags before air-gapped deployment."
       ],
       backendFeatures: [
-        "Engineered the Offline Licensing Engine (OfflineLicense.service & InitOffline) generating AES-256 + RSA sealed .pem certificates for air-gapped environments.",
-        "Built Express.js + MongoDB licensing APIs with JWT auth, rate-limiting, Stripe webhooks, Swagger OpenAPI docs, and GitHub Actions Docker CI/CD.",
-        "Maintained the public license-bb npm package along with Node.js, Java, and Python SDKs integrated across Veri5Now, Collabrix & Engage."
+        "Engineered the Offline Licensing Engine (OfflineLicense.service & InitOffline) generating RSA + AES-256 sealed .pem certificates with device fingerprinting for air-gapped environments.",
+        "Built Express.js + MongoDB APIs across client, operator, admin, mobile, and SDK routes with JWT auth, rate-limiting, Swagger OpenAPI docs, and cron license syncs.",
+        "Integrated Stripe payment & license-update webhooks (/stripe/callback, /license) alongside automated key-exchange and device-binding endpoints.",
+        "Maintained the public license-bb npm package (LicenseInternalSdk) along with Node.js, Java, and Python SDKs integrated across Veri5Now, Collabrix & Engage, deployed via Docker CI/CD."
       ],
       image: licenseImg,
       tags: ["React", "Node.js / Express", "MongoDB", "JWT", "Offline AES-256/RSA", "npm: license-bb", "Java & Python SDKs", "Stripe", "Docker", "GitHub Actions CI/CD"],
@@ -704,11 +721,15 @@ export const Bio = {
         "Production banking authenticator apps and Passwordless FIDO2 / MFA SDKs published and maintained on Google Play Store & iOS App Store.",
       frontendFeatures: [
         "Published and maintained enterprise authenticator apps on Google Play Store & iOS App Store: Canadia Bank Authenticator, ACLEDA Bank Push, and Absolute Token.",
-        "Built native Android (Kotlin/Java) and iOS (Swift/Obj-C) biometric, QR, and transaction-signing UX flows."
+        "Built native Android (Kotlin/Java with ViewBinding, DataBinding, Jetpack Lifecycle & Coroutines) and iOS (Swift/Obj-C with MaterialComponents) biometric & PIN UX flows.",
+        "Implemented CameraX QR code-scanner transaction approvals, slide-to-act confirmation gestures, signature-pad capture, and Wear OS companion support.",
+        "Engineered secure onboarding flows, multi-token account management, and real-time Firebase push approval notifications."
       ],
       backendFeatures: [
-        "Engineered Passwordless FIDO2 authentication, Push MFA (Firebase FCM), and HOTP/TOTP/OCRAv2 soft-token verification integrations.",
-        "Implemented hardware-backed Face & Voice Biometrics, SwiftyRSA public-key cryptography, KeychainAccess vaulting, and Dockerized backend SDK CI/CD via GitHub Actions."
+        "Engineered Passwordless FIDO2 authentication (AxiomPasswordlessClient), Push MFA (Firebase FCM & Crashlytics), and HOTP/TOTP/OCRAv2 soft-token verification integrations.",
+        "Implemented hardware-backed Face & Voice Biometrics, root/jailbreak detection, RNCryptor-objc / SwiftyRSA public-key cryptography, and KeychainAccess / SQLCipher encrypted storage.",
+        "Built Retrofit/GSON networking and native mobile trust SDK bridges (including Cordova & React Native bridge modules) with Kodein DI and Room persistence.",
+        "Managed Play Store & App Store release pipelines, keystore/CocoaPods dependency management, and Dockerized backend SDK CI/CD via GitHub Actions."
       ],
       image: mobileSecurity,
       tags: ["Swift", "Kotlin", "Java", "Passwordless FIDO2", "Firebase Push", "HOTP/TOTP/OCRA", "SwiftyRSA", "Docker", "GitHub Actions CI/CD", "Play Store & App Store"],
@@ -729,12 +750,14 @@ export const Bio = {
       frontendFeatures: [
         "Built Next.js & React IAM portals (axiom-protect-2.0, axiom-user-portal) and the passwordless-bb-ui FIDO2 Login/Register/Approve widget.",
         "Developed the Security Browser Extension for real-time client-side encryption, session protection, and live PII masking across web workflows.",
-        "Built admin compliance dashboards monitoring RBA risk scoring, SAML/OIDC SSO plugins, and security audit telemetry."
+        "Built admin compliance dashboards monitoring RBA risk scoring, SAML/OIDC SSO plugins, and security audit telemetry.",
+        "Created interactive risk visualizations (ApexCharts, D3 speedometer/gauge indicators, PDF audit viewers) and self-registration / RBA verification widgets."
       ],
       backendFeatures: [
         "Engineered the Middleware Agent and File Logs Security Agent for API request interception, tamper-evident security log monitoring, and compliance auditing.",
         "Built NestJS data-masking pipelines to detect and redact PII across PDF (pdf-lib), DOCX (mammoth), and XLSX files.",
-        "Implemented SAML (@ampliflex/samlify) & OIDC SSO servers with JWT sessions, Firebase auth, and Dockerized GitHub Actions CI/CD pipelines."
+        "Implemented SAML (@ampliflex/samlify) & OIDC SSO servers with JWT sessions, Firebase auth, and Dockerized GitHub Actions CI/CD pipelines.",
+        "Added Helmet security hardening, node-forge & elliptic cryptographic key utilities, device UUID fingerprinting, and multi-tenant RBAC enforcement."
       ],
       image: axiom,
       tags: ["Next.js", "NestJS", "Browser Extension", "Middleware Agent", "File Logs Security Agent", "JWT / SAML / OIDC", "Data Masking", "Passwordless FIDO2", "Docker", "GitHub Actions CI/CD"],
@@ -751,11 +774,13 @@ export const Bio = {
       frontendFeatures: [
         "Engineered a custom responsive WordPress theme (SCSS, CSS Grid & Flexbox, Vanilla JS) with modular product showcases and conversion landing pages.",
         "Built an interactive multi-currency ROI Calculator (page-roi-calculator.php) with dynamic formula execution and base64-branded PDF report generation.",
-        "Created resource-gated datasheets, webinars, use-cases, and product showcase views across desktop and mobile."
+        "Created resource-gated datasheets, webinars, use-cases, and dedicated product pages (Axiom Protect, Veri5Now, Engage) across desktop and mobile.",
+        "Implemented interactive navigation menus, form validation, accessibility-focused responsive breakpoints, and performance-optimized asset loading."
       ],
       backendFeatures: [
         "Built custom PHP & MySQL ($wpdb) persistence handlers, Custom Post Types (cpt-register.php), and nonce-protected WP Admin lead/ROI consoles with CSV export.",
         "Integrated Brevo CRM REST APIs (bluebricks_send_to_brevo) auto-mapping contact & landing-page submissions into segmented lists with automated email replies.",
+        "Structured reusable PHP template partials (header, hero, products, footer) with secure form sanitization and server-side lead deduplication.",
         "Managed production deployments, Dockerized staging parity, and GitHub Actions CI/CD workflows."
       ],
       image: bbWpImg,

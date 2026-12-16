@@ -440,6 +440,7 @@ export const LayersGrid = styled.div`
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 14px;
+  flex: 1;
 
   @media (max-width: 720px) {
     grid-template-columns: 1fr;
@@ -570,7 +571,6 @@ export const TagsWrap = styled.div`
   gap: 7px;
   padding-top: 14px;
   border-top: 1px solid ${({ theme }) => theme.border};
-  margin-top: auto;
 `;
 
 export const TechChip = styled.span`
